@@ -1,0 +1,16 @@
+export const cores = {
+  primaria: '#4F46E5',
+  primariaSuave: '#EEF2FF',
+  sucesso: '#16A34A',
+  sucessoSuave: '#DCFCE7',
+  alerta: '#D97706',
+  alertaSuave: '#FEF3C7',
+  perigo: '#DC2626',
+  perigoSuave: '#FEE2E2',
+  fundo: '#F7F8FC',
+  superficie: '#FFFFFF',
+  texto: '#0F172A',
+  textoSecundario: '#64748B',
+  borda: '#E2E8F0',
+  branco: '#FFFFFF',
+};
